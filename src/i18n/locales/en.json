@@ -1,0 +1,185 @@
+{
+    "navbar": {
+        "features": "Features",
+        "pricing": "Pricing",
+        "compliance": "Compliance",
+        "about": "About",
+        "login": "Login",
+        "requestDemo": "Request Demo"
+    },
+    "hero": {
+        "badge": "India's First AI-Powered CBG Marketplace",
+        "title": "UrjaVyapar — India's AI-Powered",
+        "titleHighlight": "CBG Marketplace",
+        "titleEnd": "for Bulk Buyers",
+        "subtitle": "Source verified, PESO-compliant CBG instantly—from 50+ certified producers across India.",
+        "requestDemo": "Request Demo",
+        "visitMarketplace": "Visit Marketplace",
+        "stats": {
+            "producers": "CBG Producers",
+            "buyers": "Bulk Buyers",
+            "traded": "kg Traded",
+            "compliant": "PESO Compliant"
+        }
+    },
+    "whyUrjaVyapar": {
+        "title": "Why Choose UrjaVyapar?",
+        "subtitle": "The most comprehensive CBG marketplace designed for modern energy businesses",
+        "features": {
+            "verified": {
+                "title": "100% Verified Suppliers",
+                "description": "All our CBG producers are PESO-certified and thoroughly vetted for quality and compliance."
+            },
+            "pricing": {
+                "title": "Transparent Pricing",
+                "description": "Real-time market rates with no hidden fees. Get the best deals with complete price transparency."
+            },
+            "delivery": {
+                "title": "Reliable Delivery",
+                "description": "Guaranteed on-time delivery with real-time tracking and logistics support across India."
+            },
+            "support": {
+                "title": "24/7 Support",
+                "description": "Round-the-clock customer support to help you with orders, queries, and technical assistance."
+            }
+        }
+    },
+    "realTimeInventory": {
+        "title": "Real-Time Inventory Management",
+        "subtitle": "Stay ahead with live inventory tracking and automated procurement",
+        "features": {
+            "liveTracking": {
+                "title": "Live Inventory Tracking",
+                "description": "Monitor stock levels in real-time across all supplier locations with automated alerts for low inventory."
+            },
+            "smartAlerts": {
+                "title": "Smart Procurement Alerts",
+                "description": "AI-powered notifications for optimal buying opportunities based on market trends and your consumption patterns."
+            },
+            "analytics": {
+                "title": "Advanced Analytics",
+                "description": "Comprehensive dashboards with predictive analytics to optimize your CBG procurement strategy."
+            }
+        }
+    },
+    "priceBenchmarking": {
+        "title": "AI-Powered Price Benchmarking",
+        "subtitle": "Make informed decisions with real-time market intelligence",
+        "features": {
+            "marketRates": {
+                "title": "Real-Time Market Rates",
+                "description": "Access live CBG prices from multiple suppliers with historical trend analysis."
+            },
+            "priceAlerts": {
+                "title": "Price Drop Alerts",
+                "description": "Get instant notifications when prices drop below your target thresholds."
+            },
+            "comparison": {
+                "title": "Supplier Comparison",
+                "description": "Compare prices, quality ratings, and delivery terms across multiple verified suppliers."
+            }
+        }
+    },
+    "voiceOrdering": {
+        "title": "Voice-Powered Ordering",
+        "subtitle": "Place orders naturally using AI voice commands in Hindi and English",
+        "features": {
+            "voiceCommands": {
+                "title": "Natural Voice Commands",
+                "description": "Simply speak your requirements - 'Order 500 kg CBG from nearest supplier' and our AI handles the rest."
+            },
+            "multiLanguage": {
+                "title": "Hindi & English Support",
+                "description": "Communicate in your preferred language with advanced multilingual voice recognition."
+            },
+            "smartProcessing": {
+                "title": "Smart Order Processing",
+                "description": "AI automatically finds the best suppliers, negotiates prices, and confirms delivery schedules."
+            }
+        }
+    },
+    "supplierCRM": {
+        "title": "Intelligent Supplier CRM",
+        "subtitle": "Build stronger relationships with data-driven supplier management",
+        "features": {
+            "performance": {
+                "title": "Performance Analytics",
+                "description": "Track supplier reliability, quality scores, and delivery performance with detailed metrics."
+            },
+            "relationship": {
+                "title": "Relationship Management",
+                "description": "Maintain detailed supplier profiles with communication history and contract management."
+            },
+            "scoring": {
+                "title": "AI Supplier Scoring",
+                "description": "Automated supplier rating system based on quality, reliability, and market competitiveness."
+            }
+        }
+    },
+    "compliance": {
+        "title": "Regulatory Compliance Made Easy",
+        "subtitle": "Stay compliant with automated documentation and regulatory tracking",
+        "features": {
+            "peso": {
+                "title": "PESO Compliance",
+                "description": "Automated PESO documentation and compliance tracking for all CBG transactions."
+            },
+            "documentation": {
+                "title": "Digital Documentation",
+                "description": "Paperless compliance with digital certificates, permits, and regulatory filings."
+            },
+            "audit": {
+                "title": "Audit Trail",
+                "description": "Complete transaction history with compliance documentation for easy auditing."
+            }
+        }
+    },
+    "testimonials": {
+        "title": "What Our Customers Say",
+        "subtitle": "Trusted by leading energy companies across India",
+        "reviews": {
+            "review1": {
+                "text": "UrjaVyapar has revolutionized our CBG procurement. The AI-powered matching and voice ordering have reduced our sourcing time by 70%.",
+                "author": "Rajesh Kumar",
+                "position": "Procurement Head, GreenEnergy Solutions"
+            },
+            "review2": {
+                "text": "The compliance automation is a game-changer. We no longer worry about PESO documentation - everything is handled seamlessly.",
+                "author": "Priya Sharma",
+                "position": "Operations Manager, EcoFuel Industries"
+            },
+            "review3": {
+                "text": "Real-time pricing and inventory management have helped us optimize costs and ensure uninterrupted supply for our operations.",
+                "author": "Amit Patel",
+                "position": "Supply Chain Director, BioPower Corp"
+            }
+        }
+    },
+    "cta": {
+        "title": "Ready to Transform Your CBG Procurement?",
+        "subtitle": "Join 120+ bulk buyers who trust UrjaVyapar for their energy needs",
+        "requestDemo": "Request Demo",
+        "visitMarketplace": "Visit Marketplace"
+    },
+    "footer": {
+        "description": "India's first AI-powered CBG marketplace connecting verified producers with bulk buyers.",
+        "quickLinks": "Quick Links",
+        "features": "Features",
+        "pricing": "Pricing",
+        "about": "About Us",
+        "contact": "Contact",
+        "legal": "Legal",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "compliance": "Compliance",
+        "support": "Support",
+        "helpCenter": "Help Center",
+        "documentation": "Documentation",
+        "apiDocs": "API Documentation",
+        "status": "System Status",
+        "rights": "All rights reserved."
+    },
+    "voiceButton": {
+        "tooltip": "Voice Assistant - Click to speak your order"
+    }
+}
